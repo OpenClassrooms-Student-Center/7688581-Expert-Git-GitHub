@@ -54,7 +54,7 @@ Merci de lire les fichiers :
 
 ## Auteurs
 
-* Antoine Cousin
+* Antoine Cousin l
 
 ## License
 
