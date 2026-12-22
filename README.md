@@ -10,10 +10,8 @@ Ces instructions permettent d'executer une copie du projet en local sur votre po
 
 Pour executer en local le projet Open Transport, vous devez au préalable installer :
 
-```
-A définir
-
-```
+git init
+git clone https://github.com/Babinovic/7688581-Expert-Git-GitHub.git
 
 ### Installation
 
@@ -54,7 +52,7 @@ Merci de lire les fichiers :
 
 ## Auteurs
 
-* **Non spécifié**
+Alain DANET
 
 ## License
 
