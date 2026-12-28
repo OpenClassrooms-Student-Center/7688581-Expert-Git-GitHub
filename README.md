@@ -1,12 +1,17 @@
 # Open Transport
 
+#version  branche test
+
+# Version branche main
+
 Application web pour covoiturage. 
+
 
 ## Getting Started
 
 Ces instructions permettent d'executer une copie du projet en local sur votre poste de travail pour le développement et les tests. Référez-vous à la section "Déploiement" pour les étapes à suivre pour déployer le projet en production.
 
-### Pré-requis
+### Prérequis
 
 Pour executer en local le projet Open Transport, vous devez au préalable installer :
 
@@ -54,7 +59,7 @@ Merci de lire les fichiers :
 
 ## Auteurs
 
-* **Non spécifié**
+* **O.P**
 
 ## License
 
