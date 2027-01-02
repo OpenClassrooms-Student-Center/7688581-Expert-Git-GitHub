@@ -33,9 +33,8 @@ A définir
 
 ## Executer les tests
 
-```
-A définir : expliquer comment executer les tests
-```
+installer un navigateur tels que Edge, firefox
+ un logiciel tes que Xampp
 
 
 ## Deployment
